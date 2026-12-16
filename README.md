@@ -1,6 +1,7 @@
 # Sales Analytics Data Pipeline on Azure: Databricks, Delta Lake, and Synapse
 
-> ![important] The Azure resources for this project were removed when my trial ended. This repo documents the design, key code and validation of the project.
+> [!important]
+> The Azure resources for this project were removed when my trial ended. This repo documents the design, key code and validation of the project.
 
 An end-to-end batch pipeline that takes raw sales CSV files in Azure Data Lake Storage, cleans and validates them in Azure Databricks, models them as a star schema in Delta Lake, and loads that model into an Azure Synapse Analytics dedicated SQL pool. Every run's data quality results are kept as an audit history.
 
