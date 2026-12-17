@@ -5,11 +5,6 @@
 
 An end-to-end batch pipeline that takes raw sales CSV files in Azure Data Lake Storage, cleans and validates them in Azure Databricks, models them as a star schema in Delta Lake, and loads that model into an Azure Synapse Analytics dedicated SQL pool. Every run's data quality results are kept as an audit history.
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?logo=delta&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
 
 
 ---
