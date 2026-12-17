@@ -1,4 +1,4 @@
-# Sales Analytics Data Pipeline on Azure: Databricks, Delta Lake, and Synapse
+# Sales Analytics Data Pipeline on Azure using Databricks, Delta Lake and Synapse
 
 > [!important]
 > The Azure resources for this project were removed when my trial ended. This repo documents the design, key code and validation of the project.
